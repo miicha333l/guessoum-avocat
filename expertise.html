@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domaines d'Expertise - Guessoum avocat</title>
+    <meta name="description" content="Découvrez les spécialisations juridiques de LexNova. Nos avocats experts vous conseillent dans tous les domaines du droit.">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#1E3A8A',
+                        },
+                        secondary: {
+                            500: '#DBEAFE',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Roboto:wght@300;400;500&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .expertise-category:hover .expertise-icon {
+            transform: rotate(10deg) scale(1.1);
+        }
+        .expertise-icon {
+            transition: transform 0.3s ease;
+        }
+        .service-item:hover {
+            background-color: #DBEAFE;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="text-2xl font-bold text-primary-500 flex items-center">
+                    <i data-feather="scale" class="mr-2"></i> Guessoum avocat
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-primary-500 transition">Accueil</a>
+                    <a href="about.html" class="text-gray-600 hover:text-primary-500 transition">À propos</a>
+                    <a href="#" class="text-primary-500 font-medium">Domaines de compétences</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-primary-500 transition">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden mt-4" id="mobile-menu">
+                <a href="index.html" class="block py-2 text-gray-600 hover:text-primary-500 transition">Accueil</a>
+                <a href="about.html" class="block py-2 text-gray-600 hover:text-primary-500 transition">À propos</a>
+                <a href="#" class="block py-2 text-primary-500">Domaines d'expertise</a>
+                <a href="contact.html" class="block py-2 text-gray-600 hover:text-primary-500 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-primary-500 text-white">
+        <div class="container mx-auto px-6 py-24">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Nos domaines de compétences</h1>
+            <p class="text-xl max-w-3xl">Des solutions juridiques sur-mesure dans chaque domaine, adaptées à vos besoins spécifiques.</p>
+        </div>
+    </section>
+
+    <!-- Expertise Categories -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Nos compétences</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Découvrez les domaines dans lesquels nos avocats excellent et peuvent vous accompagner.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Category 1 -->
+                <a href="#business" class="expertise-category bg-gray-50 rounded-lg p-8 text-center hover:shadow-md transition duration-300">
+                    <div class="bg-primary-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="briefcase" class="expertise-icon text-primary-500" width="32" height="32"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Droit des Affaires</h3>
+                    <p class="text-gray-600">Conseil aux entreprises, contrats, fusions-acquisitions et contentieux commerciaux.</p>
+                </a>
+                
+                <!-- Category 2 -->
+                <a href="#real-estate" class="expertise-category bg-gray-50 rounded-lg p-8 text-center hover:shadow-md transition duration-300">
+                    <div class="bg-primary-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="home" class="expertise-icon text-primary-500" width="32" height="32"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Droit Immobilier</h3>
+                    <p class="text-gray-600">Transactions, bail commercial, copropriété, urbanisme et contentieux immobilier.</p>
+                </a>
+                
+                <!-- Category 3 -->
+                <a href="#family" class="expertise-category bg-gray-50 rounded-lg p-8 text-center hover:shadow-md transition duration-300">
+                    <div class="bg-primary-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="users" class="expertise-icon text-primary-500" width="32" height="32"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Droit de la Famille</h3>
+                    <p class="text-gray-600">Divorce, garde d'enfants, succession, adoption et protection des vulnérables.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Law -->
+    <section id="business" class="py-16 bg-secondary-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center mb-12">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <img src="http://static.photos/office/640x360/20" alt="Droit des Affaires" class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold mb-6">Droit des Affaires</h2>
+                    <p class="text-gray-600 mb-6">Nos avocats compétents en droit des affaires accompagnent les entreprises dans toutes les étapes de leur développement, de leur création à leur transmission.</p>
+                    <p class="text-gray-600">Nous intervenons tant en conseil qu'en contentieux, avec une approche stratégique et pragmatique adaptée à chaque secteur d'activité.</p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="service-item bg-white p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="file-text" class="text-primary-500 mr-3"></i> Contrats commerciaux
+                    </h3>
+                    <p class="text-gray-600">Rédaction, négociation et analyse des contrats commerciaux, partenariats, distribution, franchise, etc.</p>
+                </div>
+                
+                <div class="service-item bg-white p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="merge" class="text-primary-500 mr-3"></i> Fusions & Acquisitions
+                    </h3>
+                    <p class="text-gray-600">Accompagnement dans les opérations de croissance externe, due diligence, négociations et structuration.</p>
+                </div>
+                
+                <div class="service-item bg-white p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="trending-up" class="text-primary-500 mr-3"></i> Droit de la Concurrence
+                    </h3>
+                    <p class="text-gray-600">Conseil en pratiques restrictives de concurrence, concentration, abus de position dominante et ententes.</p>
+                </div>
+                
+                <div class="service-item bg-white p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="shield" class="text-primary-500 mr-3"></i> Conformité & RSE
+                    </h3>
+                    <p class="text-gray-600">Mise en place de dispositifs de compliance (Loi Sapin II, RGPD, devoir de vigilance) et stratégie RSE.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real Estate Law -->
+    <section id="real-estate" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row-reverse items-center mb-12">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <img src="http://static.photos/real-estate/640x360/10" alt="Droit Immobilier" class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="md:w-1/2 md:pr-12">
+                    <h2 class="text-3xl font-bold mb-6">Droit Immobilier</h2>
+                    <p class="text-gray-600 mb-6">Notre équipe compétents en droit immobilier intervient auprès des particuliers, promoteurs, investisseurs et établissements financiers sur l'ensemble des aspects juridiques des transactions et contentieux immobiliers.</p>
+                    <p class="text-gray-600">Nous combinons expertise technique et connaissance approfondie du marché pour sécuriser vos opérations.</p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="service-item bg-gray-50 p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="dollar-sign" class="text-primary-500 mr-3"></i> Transactions immobilières
+                    </h3>
+                    <p class="text-gray-600">Acquisition, vente, promotion immobilière, montage d'opérations complexes et résolution des litiges.</p>
+                </div>
+                
+                <div class="service-item bg-gray-50 p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="file-plus" class="text-primary-500 mr-3"></i> Bail commercial
+                    </h3>
+                    <p class="text-gray-600">Négociation, rédaction et renouvellement de baux commerciaux, fixation du loyer, expulsion et contentieux.</p>
+                </div>
+                
+                <div class="service-item bg-gray-50 p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="layers" class="text-primary-500 mr-3"></i> Copropriété
+                    </h3>
+                    <p class="text-gray-600">Conseil aux syndics et copropriétaires, assemblées générales, travaux et contentieux en copropriété.</p>
+                </div>
+                
+                <div class="service-item bg-gray-50 p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="map" class="text-primary-500 mr-3"></i> Urbanisme
+                    </h3>
+                    <p class="text-gray-600">Permis de construire, certificats d'urbanisme, contentieux administratif et droit de préemption.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Law -->
+    <section id="family" class="py-16 bg-secondary-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center mb-12">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <img src="http://static.photos/people/640x360/15" alt="Droit de la Famille" class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold mb-6">Droit de la Famille</h2>
+                    <p class="text-gray-600 mb-6">Nos avocats compétents en droit de la famille accompagnent avec humanité et discrétion les particuliers dans les moments clés de leur vie familiale.</p>
+                    <p class="text-gray-600">Nous privilégions les solutions amiables tout en étant prêts à défendre fermement vos droits lorsque cela s'avère nécessaire.</p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="service-item bg-white p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="heart" class="text-primary-500 mr-3"></i> Divorce & Séparation
+                    </h3>
+                    <p class="text-gray-600">Conseil sur les différents types de divorce, convention de divorce, prestation compensatoire et partage des biens.</p>
+                </div>
+                
+                <div class="service-item bg-white p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="smile" class="text-primary-500 mr-3"></i> Autorité parentale
+                    </h3>
+                    <p class="text-gray-600">Garde des enfants, droit de visite et d'hébergement, pension alimentaire et déménagement avec enfants.</p>
+                </div>
+                
+                <div class="service-item bg-white p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="users" class="text-primary-500 mr-3"></i> Succession
+                    </h3>
+                    <p class="text-gray-600">Rédaction de testaments, déclaration de succession, donation, indivision et contentieux successoraux.</p>
+                </div>
+                
+                <div class="service-item bg-white p-6 rounded-lg border border-gray-200 transition duration-300">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i data-feather="shield" class="text-primary-500 mr-3"></i> Protection des vulnérables
+                    </h3>
+                    <p class="text-gray-600">Mesures de protection (sauvegarde de justice, curatelle, tutelle), mandats de protection future et abus de faiblesse.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Services -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Autres domaines d'intervention</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Nous couvrons également d'autres compétences juridiques pour répondre à l'ensemble de vos besoins.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-gray-50 p-6 rounded-lg text-center">
+                    <div class="bg-primary-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="dollar-sign" class="text-primary-500" width="20"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Droit Fiscal</h3>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg text-center">
+                    <div class="bg-primary-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="globe" class="text-primary-500" width="20"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Droit International</h3>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg text-center">
+                    <div class="bg-primary-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="cpu" class="text-primary-500" width="20"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Propriété Intellectuelle</h3>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg text-center">
+                    <div class="bg-primary-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="activity" class="text-primary-500" width="20"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Droit Social</h3>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="contact.html" class="inline-flex items-center bg-primary-500 text-white px-8 py-3 rounded-md font-medium hover:bg-primary-600 transition duration-300">
+                    Discuter de votre situation
+                    <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i data-feather="scale" class="mr-2"></i> Guessoum avocat
+                    </h3>
+                    <p class="text-gray-400">Votre partenaire juridique pour des solutions sur-mesure et innovantes.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Navigation</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Accueil</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">À propos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Domaines de compétences</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Nous contacter</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="mr-2 mt-1" width="16"></i>
+                            <span>1A Avenue Gabriel Lippmann, 57970 YUTZ</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2" width="16"></i>
+                            <span>06 49 72 34 70</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2" width="16"></i>
+                            <span>sahra.guessoum.avocat@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Horaires</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Lundi - Vendredi : 9h - 18h</li>
+                        <li>Samedi : Sur rendez-vous</li>
+                        <li>Dimanche : Fermé(disponible en urgence)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 Guessoum avocat - Tous droits réservés.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="facebook" width="20"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="twitter" width="20"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="linkedin" width="20"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Feather icons replacement
+        feather.replace();
+    </script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Guessoum avocat</title>
+    <meta name="description" content="Contactez les avocats de LexNova pour un conseil personnalisé. Prenez rendez-vous ou posez vos questions via notre formulaire sécurisé.">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#1E3A8A',
+                        },
+                        secondary: {
+                            500: '#DBEAFE',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Roboto:wght@300;400;500&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .form-input:focus {
+            border-color: #1E3A8A;
+            box-shadow: 0 0 0 2px rgba(30, 58, 138, 0.2);
+        }
+        #map {
+            height: 400px;
+            width: 100%;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="text-2xl font-bold text-primary-500 flex items-center">
+                    <i data-feather="scale" class="mr-2"></i> Guessoum avocat
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-primary-500 transition">Accueil</a>
+                    <a href="about.html" class="text-gray-600 hover:text-primary-500 transition">À propos</a>
+                    <a href="expertise.html" class="text-gray-600 hover:text-primary-500 transition">Domaines de compétences</a>
+                    <a href="#" class="text-primary-500 font-medium">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden mt-4" id="mobile-menu">
+                <a href="index.html" class="block py-2 text-gray-600 hover:text-primary-500 transition">Accueil</a>
+                <a href="about.html" class="block py-2 text-gray-600 hover:text-primary-500 transition">À propos</a>
+                <a href="expertise.html" class="block py-2 text-gray-600 hover:text-primary-500 transition">Domaines de compétences</a>
+                <a href="#" class="block py-2 text-primary-500">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-primary-500 text-white">
+        <div class="container mx-auto px-6 py-24">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Contactez-nous</h1>
+            <p class="text-xl max-w-3xl">Notre équipe est à votre disposition pour répondre à vos questions et vous conseiller sur votre situation juridique.</p>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 md:pr-12 mb-12 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-6">Prenez rendez-vous</h2>
+                    <p class="text-gray-600 mb-8">Remplissez ce formulaire pour demander un rendez-vous ou poser vos questions. Nous vous répondrons dans les plus brefs délais.</p>
+                    
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nom complet *</label>
+                            <input type="text" id="name" name="name" required class="form-input w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email *</label>
+                            <input type="email" id="email" name="email" required class="form-input w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        </div>
+                        
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" class="form-input w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Sujet *</label>
+                            <select id="subject" name="subject" required class="form-input w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500">
+                                <option value="" disabled selected>Sélectionnez un sujet</option>
+                                <option value="business">Droit des Affaires</option>
+                                <option value="real-estate">Droit Immobilier</option>
+                                <option value="family">Droit de la Famille</option>
+                                <option value="other">Autre demande</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message *</label>
+                            <textarea id="message" name="message" rows="5" required class="form-input w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary-500"></textarea>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <input type="checkbox" id="consent" name="consent" required class="h-4 w-4 text-primary-500 focus:ring-primary-500 border-gray-300 rounded">
+                            <label for="consent" class="ml-2 block text-sm text-gray-700">
+                                J'accepte que mes données soient traitées conformément à la politique de confidentialité.
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary-500 text-white px-6 py-3 rounded-md font-medium hover:bg-primary-600 transition duration-300">
+                            Envoyer la demande
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold mb-6">Nos coordonnées</h2>
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i data-feather="map-pin" class="text-primary-500" width="20"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">Adresse</h3>
+                                <p class="text-gray-600">1A Avenue Gabriel Lippmann<br>57970 YUTZ, France</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i data-feather="phone" class="text-primary-500" width="20"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">Téléphone</h3>
+                                <p class="text-gray-600">06 49 72 34 70</p>
+                                <p class="text-sm text-gray-500 mt-1">Lundi - Vendredi : 9h - 18h</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i data-feather="mail" class="text-primary-500" width="20"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">Email</h3>
+                                <p class="text-gray-600">sahra.guessoum.avocat@gmail.com</p>
+                                <p class="text-sm text-gray-500 mt-1">Réponse sous 24h en semaine</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 p-3 rounded-full mr-4">
+                                <i data-feather="clock" class="text-primary-500" width="20"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold mb-1">Horaires</h3>
+                                <p class="text-gray-600">
+                                    <span class="block">Lundi - Vendredi : 9h - 18h</span>
+                                    <span class="block">Samedi : Sur rendez-vous</span>
+                                    <span class="block">Dimanche : Fermé</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-10">
+                        <h3 class="font-bold mb-4">Réseaux sociaux</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-primary-100 w-10 h-10 rounded-full flex items-center justify-center text-primary-500 hover:bg-primary-200 transition">
+                                <i data-feather="facebook" width="18"></i>
+                            </a>
+                            <a href="#" class="bg-primary-100 w-10 h-10 rounded-full flex items-center justify-center text-primary-500 hover:bg-primary-200 transition">
+                                <i data-feather="twitter" width="18"></i>
+                            </a>
+                            <a href="#" class="bg-primary-100 w-10 h-10 rounded-full flex items-center justify-center text-primary-500 hover:bg-primary-200 transition">
+                                <i data-feather="linkedin" width="18"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-bold mb-4">Nous trouver</h3>
+                        <div id="map" class="shadow-md">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2053.7084083904588!2d6.196525075500604!3d49.36290346507146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDnCsDIxJzQ2LjQiTiA2wrAxMSc1Ni44IkU!5e1!3m2!1sfr!2sfr!4v1759341548427!5m2!1sfr!2sfr" 
+                                width="600" 
+                                height="450" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-secondary-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Questions fréquentes</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Trouvez rapidement des réponses aux questions les plus courantes sur nos services.</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <button class="flex justify-between items-center w-full text-left focus:outline-none" onclick="toggleFAQ(1)">
+                        <h3 class="font-bold">Comment prendre rendez-vous avec un avocat ?</h3>
+                        <i data-feather="chevron-down" class="text-primary-500 transform transition duration-300" id="faq-icon-1"></i>
+                    </button>
+                    <div class="mt-4 hidden" id="faq-content-1">
+                        <p class="text-gray-600">Vous pouvez remplir notre formulaire de contact en ligne, nous appeler directement au 06 49 72 34 70, ou envoyer un email à sahra.guessoum.avocat@gmail.com. Notre secrétariat vous recontactera dans les 24 heures ouvrables pour confirmer votre rendez-vous.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <button class="flex justify-between items-center w-full text-left focus:outline-none" onclick="toggleFAQ(2)">
+                        <h3 class="font-bold">Quels sont vos honoraires ?</h3>
+                        <i data-feather="chevron-down" class="text-primary-500 transform transition duration-300" id="faq-icon-2"></i>
+                    </button>
+                    <div class="mt-4 hidden" id="faq-content-2">
+                        <p class="text-gray-600">Nos honoraires varient en fonction de la complexité de votre dossier, de l'expérience de l'avocat et du temps nécessaire. Nous proposons une première consultation (30-45 min) à tarif fixe de 150€ HT. À l'issue de cette consultation, nous vous remettons une proposition détaillée avec nos honoraires estimés.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <button class="flex justify-between items-center w-full text-left focus:outline-none" onclick="toggleFAQ(3)">
+                        <h3 class="font-bold">Puis-je bénéficier de l'aide juridictionnelle ?</h3>
+                        <i data-feather="chevron-down" class="text-primary-500 transform transition duration-300" id="faq-icon-3"></i>
+                    </button>
+                    <div class="mt-4 hidden" id="faq-content-3">
+                        <p class="text-gray-600">Oui, certains de nos avocats sont habilités à travailler dans le cadre de l'aide juridictionnelle. Nous pouvons vous aider à constituer votre dossier de demande. L'éligibilité dépend de vos ressources et de la nature de votre affaire. N'hésitez pas à nous contacter pour une évaluation préalable.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <button class="flex justify-between items-center w-full text-left focus:outline-none" onclick="toggleFAQ(4)">
+                        <h3 class="font-bold">Quelle est la durée moyenne d'une procédure ?</h3>
+                        <i data-feather="chevron-down" class="text-primary-500 transform transition duration-300" id="faq-icon-4"></i>
+                    </button>
+                    <div class="mt-4 hidden" id="faq-content-4">
+                        <p class="text-gray-600">La durée varie considérablement selon la nature du dossier, la juridiction concernée et la complexité de l'affaire. Une procédure simple devant le tribunal de grande instance peut durer 6 à 12 mois, tandis qu'un contentieux complexe peut s'étendre sur plusieurs années. Lors de notre premier entretien, nous vous donnerons une estimation plus précise en fonction de votre situation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i data-feather="scale" class="mr-2"></i> Guessoum avocat
+                    </h3>
+                    <p class="text-gray-400">Votre partenaire juridique pour des solutions sur-mesure et innovantes.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Navigation</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Accueil</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">À propos</a></li>
+                        <li><a href="expertise.html" class="text-gray-400 hover:text-white transition">Domaines d'expertise</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Nous contacter</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="mr-2 mt-1" width="16"></i>
+                            <span>1A Avenue Gabriel Lippmann, 57970 YUTZ</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2" width="16"></i>
+                            <span>06 49 72 34 70</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2" width="16"></i>
+                            <span>sahra.guessoum.avocat@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Horaires d'ouverture</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Lundi - Vendredi : 9h - 18h</li>
+                        <li>Samedi : Sur rendez-vous</li>
+                        <li>Dimanche : Fermé(disponible en urgence)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 Guessoum avocat - Tous droits réservés.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="facebook" width="20"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="twitter" width="20"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="linkedin" width="20"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // FAQ Toggle
+        function toggleFAQ(id) {
+            const content = document.getElementById(`faq-content-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            
+            content.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+        // Feather icons replacement
+                feather.replace();
+    </script>
+
+    
+</body>
+</html>

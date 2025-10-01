@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Guessoum avocat</title>
+    <meta name="description" content="Découvrez l'histoire, les valeurs et l'équipe du cabinet LexNova. Expertise, engagement et résultats au service de nos clients.">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#1E3A8A',
+                        },
+                        secondary: {
+                            500: '#DBEAFE',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Roboto:wght@300;400;500&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .history-timeline {
+            position: relative;
+        }
+        .history-timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #1E3A8A;
+            transform: translateX(-50%);
+        }
+        @media (max-width: 768px) {
+            .history-timeline::before {
+                left: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="index.html" class="text-2xl font-bold text-primary-500 flex items-center">
+                    <i data-feather="scale" class="mr-2"></i> Guessoum avocat
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-primary-500 transition">Accueil</a>
+                    <a href="#" class="text-primary-500 font-medium">À propos</a>
+                    <a href="expertise.html" class="text-gray-600 hover:text-primary-500 transition">Domaines de compétences</a>
+                    <a href="contact.html" class="text-gray-600 hover:text-primary-500 transition">Contact</a>
+                </div>
+                <button class="md:hidden focus:outline-none" id="menu-toggle">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden mt-4" id="mobile-menu">
+                <a href="index.html" class="block py-2 text-gray-600 hover:text-primary-500 transition">Accueil</a>
+                <a href="#" class="block py-2 text-primary-500">À propos</a>
+                <a href="expertise.html" class="block py-2 text-gray-600 hover:text-primary-500 transition">Domaines d'expertise</a>
+                <a href="contact.html" class="block py-2 text-gray-600 hover:text-primary-500 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-primary-500 text-white">
+        <div class="container mx-auto px-6 py-24">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Notre histoire, nos valeurs</h1>
+            <p class="text-xl max-w-3xl">Fondé sur des principes d'excellence et d'intégrité, Guessoum avocat s'engage à fournir des solutions juridiques innovantes et sur-mesure.</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Notre histoire</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">De nos modestes débuts à notre position actuelle de cabinet de référence, découvrez le parcours qui a façonné LexNova.</p>
+            </div>
+            
+            <div class="history-timeline max-w-4xl mx-auto">
+                <!-- Timeline Item 1 -->
+                <div class="flex flex-col md:flex-row mb-12 relative">
+                    <div class="md:w-1/2 md:pr-12 mb-6 md:mb-0 text-right">
+                        <h3 class="text-xl font-bold mb-2">2020 - Fondation</h3>
+                        <p class="text-gray-600">Création du cabinet par Me Dupont avec deux collaborateurs, spécialisé en droit des affaires.</p>
+                    </div>
+                    <div class="hidden md:block md:w-1/2"></div>
+                    <div class="absolute left-1/2 top-0 -ml-3 w-6 h-6 rounded-full bg-primary-500 border-4 border-white -translate-x-1/2"></div>
+                </div>
+                
+                <!-- Timeline Item 2 -->
+                <div class="flex flex-col md:flex-row mb-12 relative">
+                    <div class="hidden md:block md:w-1/2 md:pr-12"></div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <h3 class="text-xl font-bold mb-2">2023 - Première expansion</h3>
+                        <p class="text-gray-600">Ouverture d'un deuxième bureau et recrutement de cinq nouveaux avocats pour couvrir le droit immobilier et fiscal.</p>
+                    </div>
+                    <div class="absolute left-1/2 top-0 -ml-3 w-6 h-6 rounded-full bg-primary-500 border-4 border-white -translate-x-1/2"></div>
+                </div>
+                
+                <!-- Timeline Item 3 -->
+                <div class="flex flex-col md:flex-row mb-12 relative">
+                    <div class="md:w-1/2 md:pr-12 mb-6 md:mb-0 text-right">
+                        <h3 class="text-xl font-bold mb-2">2024 - Reconnaissance</h3>
+                        <p class="text-gray-600">Classé parmi les "10 cabinets à suivre" par le magazine Legal Excellence pour nos innovations en médiation.</p>
+                    </div>
+                    <div class="hidden md:block md:w-1/2"></div>
+                    <div class="absolute left-1/2 top-0 -ml-3 w-6 h-6 rounded-full bg-primary-500 border-4 border-white -translate-x-1/2"></div>
+                </div>
+                
+                <!-- Timeline Item 4 -->
+                <div class="flex flex-col md:flex-row relative">
+                    <div class="hidden md:block md:w-1/2 md:pr-12"></div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <h3 class="text-xl font-bold mb-2">2025 - Aujourd'hui</h3>
+                        <p class="text-gray-600">Une équipe de 25 avocats spécialisés, trois bureaux en France et des clients dans 15 pays.</p>
+                    </div>
+                    <div class="absolute left-1/2 top-0 -ml-3 w-6 h-6 rounded-full bg-primary-500 border-4 border-white -translate-x-1/2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="py-16 bg-secondary-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Nos valeurs fondamentales</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Ces principes guident chacune de nos actions et décisions au quotidien.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <div class="bg-primary-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="shield" class="text-primary-500" width="28" height="28"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Intégrité</h3>
+                    <p class="text-gray-600">Nous plaçons l'éthique et la transparence au cœur de notre pratique, garantissant des conseils toujours dans votre intérêt.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <div class="bg-primary-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="award" class="text-primary-500" width="28" height="28"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Excellence</h3>
+                    <p class="text-gray-600">Une exigence permanente de qualité et de perfectionnement caractérise notre approche du droit.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <div class="bg-primary-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="heart" class="text-primary-500" width="28" height="28"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Engagement</h3>
+                    <p class="text-gray-600">Votre réussite est notre priorité. Nous nous investissons pleinement dans chaque dossier qui nous est confié.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Notre équipe</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Des professionnels expérimentés et passionnés par leur métier, unis par une culture commune d'excellence.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden">
+                    <img src="http://static.photos/blurred/640x360/134" alt="Me Dupont" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold">Me Jean Dupont</h3>
+                        <p class="text-primary-500 mb-3">Fondateur & Associé - Droit des Affaires</p>
+                        <p class="text-gray-600 mb-4">25 ans d'expérience en droit commercial international. Ancien professeur à la Sorbonne.</p>
+                        <div class="flex space-x-2">
+                            <a href="#" class="text-primary-500 hover:text-primary-700">
+                                <i data-feather="linkedin" width="18"></i>
+                            </a>
+                            <a href="#" class="text-primary-500 hover:text-primary-700">
+                                <i data-feather="mail" width="18"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden">
+                    <img src="http://static.photos/people/640x360/11" alt="Me Martin" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold">Me Sophie Martin</h3>
+                        <p class="text-primary-500 mb-3">Associée - Droit de la Famille</p>
+                        <p class="text-gray-600 mb-4">Compétentes dans le domaine des divorces complexes et de la protection des enfants. Médiatrice agréée.</p>
+                        <div class="flex space-x-2">
+                            <a href="#" class="text-primary-500 hover:text-primary-700">
+                                <i data-feather="linkedin" width="18"></i>
+                            </a>
+                            <a href="#" class="text-primary-500 hover:text-primary-700">
+                                <i data-feather="mail" width="18"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden">
+                    <img src="http://static.photos/people/640x360/12" alt="Me Leroy" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold">Me Thomas Leroy</h3>
+                        <p class="text-primary-500 mb-3">Associé - Droit Immobilier</p>
+                        <p class="text-gray-600 mb-4">Expert en transactions immobilières complexes et contentieux de copropriété.</p>
+                        <div class="flex space-x-2">
+                            <a href="#" class="text-primary-500 hover:text-primary-700">
+                                <i data-feather="linkedin" width="18"></i>
+                            </a>
+                            <a href="#" class="text-primary-500 hover:text-primary-700">
+                                <i data-feather="mail" width="18"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="contact.html" class="inline-flex items-center bg-primary-500 text-white px-8 py-3 rounded-md font-medium hover:bg-primary-600 transition duration-300">
+                    Rencontrer notre équipe
+                    <i data-feather="arrow-right" class="ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i data-feather="scale" class="mr-2"></i> Guessoum avocat
+                    </h3>
+                    <p class="text-gray-400">Votre partenaire juridique pour des solutions sur-mesure et innovantes.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Navigation</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Accueil</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">À propos</a></li>
+                        <li><a href="expertise.html" class="text-gray-400 hover:text-white transition">Domaines de compétences</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Nous contacter</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="mr-2 mt-1" width="16"></i>
+                            <span>1A Avenue Gabriel Lippmann, 57970 YUTZ</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2" width="16"></i>
+                            <span>06 49 72 34 70</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2" width="16"></i>
+                            <span>sahra.guessoum.avocat@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Horaires</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Lundi - Vendredi : 9h - 18h</li>
+                        <li>Samedi : Sur rendez-vous</li>
+                        <li>Dimanche : Fermé(disponible en urgence)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 Guessoum avocat - Tous droits réservés.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="facebook" width="20"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="twitter" width="20"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="linkedin" width="20"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Feather icons replacement
+        feather.replace();
+    </script>
+</body>
+</html>
